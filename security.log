@@ -14,3 +14,254 @@
 {"level":"info","message":"New user signed up: wahaj@gmail.com"}
 {"level":"warn","message":"Login failed. User not found: wahaj"}
 {"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"New user signed up: wahaj@gmail.com"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"info","message":"Application started"}
+{"level":"warn","message":"Login failed. User not found: wahaj"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Application started"}
+{"level":"warn","message":"Unauthorized API access attempt"}
+{"level":"warn","message":"Unauthorized API access attempt"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"New user signed up: test@test.com"}
+{"level":"warn","message":"Login failed. Incorrect password for: test@test.com"}
+{"level":"warn","message":"Login failed. Incorrect password for: test@test.com"}
+{"level":"warn","message":"Possible intrusion detected. Account temporarily blocked: test@test.com"}
+{"level":"warn","message":"Login failed. Incorrect password for: test@test.com"}
+{"level":"warn","message":"Blocked login attempt detected for: test@test.com"}
+{"level":"info","message":"Application started"}
+{"level":"warn","message":"Login failed. User not found: test@test.com"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"New user signed up: test@test.com"}
+{"level":"info","message":"Login successful for: test@test.com"}
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Application started"}
+{"level":"warn","message":"Login failed. User not found: zaproxy@example.com"}
+{"level":"info","message":"Application started"}
+{"level":"warn","message":"Invalid signup attempt with email: c:/Windows/system.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: ../../../../../../../../../../../../../../../../Windows/system.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: c:\\Windows\\system.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: ..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\Windows\\system.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: /etc/passwd"}
+{"level":"warn","message":"Invalid signup attempt with email: ../../../../../../../../../../../../../../../../etc/passwd"}
+{"level":"warn","message":"Invalid signup attempt with email: /"}
+{"level":"warn","message":"Invalid signup attempt with email: ../../../../../../../../../../../../../../../../"}
+{"level":"warn","message":"Invalid signup attempt with email: c:/"}
+{"level":"warn","message":"Invalid signup attempt with email: c:\\"}
+{"level":"warn","message":"Invalid signup attempt with email: WEB-INF/web.xml"}
+{"level":"warn","message":"Invalid signup attempt with email: WEB-INF\\web.xml"}
+{"level":"warn","message":"Invalid signup attempt with email: /WEB-INF/web.xml"}
+{"level":"warn","message":"Invalid signup attempt with email: \\WEB-INF\\web.xml"}
+{"level":"warn","message":"Invalid signup attempt with email: thishouldnotexistandhopefullyitwillnot"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: http://www.google.com/"}
+{"level":"warn","message":"Invalid signup attempt with email: http://www.google.com:80/"}
+{"level":"warn","message":"Invalid signup attempt with email: http://www.google.com"}
+{"level":"warn","message":"Invalid signup attempt with email: http://www.google.com/search?q=ZAP"}
+{"level":"warn","message":"Invalid signup attempt with email: http://www.google.com:80/search?q=ZAP"}
+{"level":"warn","message":"Invalid signup attempt with email: www.google.com/"}
+{"level":"warn","message":"Invalid signup attempt with email: www.google.com:80/"}
+{"level":"warn","message":"Invalid signup attempt with email: www.google.com"}
+{"level":"warn","message":"Invalid signup attempt with email: www.google.com/search?q=ZAP"}
+{"level":"warn","message":"Invalid signup attempt with email: www.google.com:80/search?q=ZAP"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: 8458823647618842466.owasp.org"}
+{"level":"warn","message":"Invalid signup attempt with email: https://8458823647618842466.owasp.org"}
+{"level":"warn","message":"Invalid signup attempt with email: https://8458823647618842466%2eowasp%2eorg"}
+{"level":"warn","message":"Invalid signup attempt with email: 5;URL='https://8458823647618842466.owasp.org'"}
+{"level":"warn","message":"Invalid signup attempt with email: URL='http://8458823647618842466.owasp.org'"}
+{"level":"warn","message":"Invalid signup attempt with email: https://8458823647618842466.owasp.org/?zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: 5;URL='https://8458823647618842466.owasp.org/?zaproxy@example.com'"}
+{"level":"warn","message":"Invalid signup attempt with email: https://\\8458823647618842466.owasp.org"}
+{"level":"warn","message":"Invalid signup attempt with email: http://\\8458823647618842466.owasp.org"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: <!--#EXEC cmd=\"ls /\"-->"}
+{"level":"warn","message":"Invalid signup attempt with email: \"><!--#EXEC cmd=\"ls /\"--><"}
+{"level":"warn","message":"Invalid signup attempt with email: <!--#EXEC cmd=\"dir \\\"-->"}
+{"level":"warn","message":"Invalid signup attempt with email: \"><!--#EXEC cmd=\"dir \\\"--><"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: 0W45pz4p"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com0W45pz4p"}
+{"level":"warn","message":"Invalid signup attempt with email: '\"<scrIpt>alert(1);</scRipt>"}
+{"level":"warn","message":"Invalid signup attempt with email: '\"\u0000<scrIpt>alert(1);</scRipt>"}
+{"level":"warn","message":"Invalid signup attempt with email: '\"<img src=x onerror=prompt()>"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: '"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'"}
+{"level":"warn","message":"Invalid signup attempt with email: \""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\""}
+{"level":"warn","message":"Invalid signup attempt with email: ;"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;"}
+{"level":"warn","message":"Invalid signup attempt with email: '("}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'("}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com AND 1=1 --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com' AND '1'='1' --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\" AND \"1\"=\"1\" --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com AND 1=1"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com' AND '1'='1"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\" AND \"1\"=\"1"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com UNION ALL select NULL --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com' UNION ALL select NULL --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\" UNION ALL select NULL --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com) UNION ALL select NULL --"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com') UNION ALL select NULL --"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: cat /etc/passwd"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com&cat /etc/passwd&"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;cat /etc/passwd;"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"&cat /etc/passwd&\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\";cat /etc/passwd;\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'&cat /etc/passwd&'"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com';cat /etc/passwd;'"}
+{"level":"warn","message":"Invalid signup attempt with email: type %SYSTEMROOT%\\win.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com&type %SYSTEMROOT%\\win.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com|type %SYSTEMROOT%\\win.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"&type %SYSTEMROOT%\\win.ini&\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"|type %SYSTEMROOT%\\win.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'&type %SYSTEMROOT%\\win.ini&'"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'|type %SYSTEMROOT%\\win.ini"}
+{"level":"warn","message":"Invalid signup attempt with email: get-help"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;get-help"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\";get-help"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com';get-help"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;get-help #"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: \"'"}
+{"level":"warn","message":"Invalid signup attempt with email: <!--"}
+{"level":"warn","message":"Invalid signup attempt with email: ]]>"}
+{"level":"warn","message":"Invalid signup attempt with email: zj 3889*5882 zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{5616*2134}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj${5354*7521}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj#{4909*8498}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{#9336*3925}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{@2980*7712}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{{8680*5604}}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{{=7215*6069}}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj<%=5831*3815%>zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj#set($x=8207*3601)${x}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj<p th:text=\"${5484*1729}\"></p>zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{@math key=\"8252\" method=\"multiply\" operand=\"3746\"/}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{{95650|add:62940}}zj"}
+{"level":"warn","message":"Invalid signup attempt with email: zj{{print \"3585\" \"6638\"}}zj"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com&sleep 15.0&"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;sleep 15.0;"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"&sleep 15.0&\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\";sleep 15.0;\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'&sleep 15.0&'"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com';sleep 15.0;'"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com&timeout /T 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com|timeout /T 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"&timeout /T 15.0&\""}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\"|timeout /T 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'&timeout /T 15.0&'"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com'|timeout /T 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;start-sleep -s 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com\";start-sleep -s 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com';start-sleep -s 15.0"}
+{"level":"warn","message":"Invalid signup attempt with email: zaproxy@example.com;start-sleep -s 15.0 #"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"info","message":"New user signed up: zaproxy@example.com"}
+{"level":"warn","message":"Invalid signup attempt with email: <"}
+{"level":"warn","message":"Invalid signup attempt with email: <xsl:value-of select=\"system-property('xsl:vendor')\"/>"}
+{"level":"warn","message":"Invalid signup attempt with email: system-property('xsl:vendor')/>"}
+{"level":"warn","message":"Invalid signup attempt with email: \"/><xsl:value-of select=\"system-property('xsl:vendor')\"/><!--"}
+{"level":"info","message":"Application started"}

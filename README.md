@@ -1,31 +1,33 @@
 # Cybersecurity Internship Project
 
 ## Overview
-This project is a simple Node.js web application that I used to understand common web security issues and how to fix them. The main idea was to first test the application for vulnerabilities and then improve it step by step.
+This project is a simple Node.js web application developed during my cybersecurity internship to understand common web security vulnerabilities and how they can be fixed. The application was tested for weaknesses and then improved step by step using different security techniques.
 
 ## Features
-- Fixed XSS by sanitizing user input before displaying it  
-- Added input validation using validator  
-- Secured passwords using bcrypt hashing  
-- Implemented basic JWT authentication after login  
-- Added Helmet for better security headers  
-- Added logging using Winston  
+- XSS protection using output sanitization  
+- Input validation using `validator`  
+- Password hashing using `bcrypt`  
+- JWT-based authentication  
+- Security headers using `Helmet`  
+- Rate limiting against brute-force attacks  
+- CSRF protection using `csurf`  
+- API key protection for secure routes  
+- CORS configuration  
+- Logging and monitoring using `Winston`  
+- OWASP ZAP security scanning and dependency auditing  
 
 ## How to Run
 
-1. Install dependencies:
-npm install  
+### Install dependencies
+```bash
+npm install
+Start the server
+npm start
+Open in browser
+http://localhost:5006
+Project Structure
+index.js → Main backend application
+security.log → Application logs
+Summary
 
-2. Start the server:
-npm start  
-
-3. Open in browser:
-http://localhost:5006  
-
-## Project Structure
-- index.js → main application logic  
-- public / views → frontend pages  
-- security.log → logs of application activity  
-
-## Summary
-In this project, I explored how common vulnerabilities like XSS, poor input handling, and plain text password storage can affect a web application. I then applied basic fixes to improve security and tested the application again to confirm the changes.
+In this project, I explored common web vulnerabilities such as XSS, insecure authentication, weak input handling and CSRF attacks. Different security improvements were implemented throughout the internship, and the application was tested again to verify that the vulnerabilities were properly mitigated.
